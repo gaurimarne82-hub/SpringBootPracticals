@@ -20,6 +20,8 @@ public class Product {
     private String name;
 
     private double price;
+    
+    private String category;
 
     // Default Constructor
     public Product() {
@@ -38,11 +40,18 @@ public class Product {
     public String getName() {
         return name;
     }
+    
+    public String getCategory() {
+        return category;
+    }
 
     public void setName(String name) {
         this.name = name;
     }
 
+    public void setCategory(String category) {
+        this.category = category;
+    }
     public double getPrice() {
         return price;
     }
